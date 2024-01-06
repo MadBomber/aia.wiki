@@ -21,5 +21,5 @@
 - [[workflow order|Workflow]]
   - [[wo_configuration|Configuration]]
   - [[wo_dynamic_processing|Dynamic Content Processing]]
-- [[prompt-management|File System Organization]]
+- [[File System Organization](prompt-management)
 
