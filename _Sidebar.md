@@ -1,9 +1,10 @@
 `aia` AI Assistant
 
 - [[Home]]
-- [[CLI Options]]
-  - [[Switch Options]]
-  - [[Value Options]]
+- [[help|Usage/Help Summary]]
+- [[CLI Options|Option Details]]
+  - [[Switch Options|Switches]]
+  - [[Value Options|Values]]
 - [[CLI Utilities]]
   - [[mods]]
   - [[sgpt]]
@@ -21,4 +22,4 @@
   - [[wo_configuration|Configuration]]
   - [[wo_dynamic_processing|Dynamic Content Processing]]
 - [[prompt-management|File System Organization]]
-- [[help|Usage/Help Summary]
+
