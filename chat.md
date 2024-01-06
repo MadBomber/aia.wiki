@@ -1,0 +1,1 @@
+The `--chat` switch option enables chat mode.
