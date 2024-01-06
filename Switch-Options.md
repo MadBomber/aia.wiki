@@ -2,8 +2,8 @@ Every switch option has an associated [[Config Item]] which can be access using 
 
 | Switch Option | Config Item | Default Value | Envar Key |
 | ------------- | ----------- | ------------- | --------- |
-| [[--chat]]    | chat?       | false         | AIA_CHAT |
-| [[--terse]]   | terse?      | false         | AIA_TERSE |
-| [[--debug]]   | debug?      | false         | AIA_DEBUG |
-| [[--verbose]] | verbose?    | false         | AIA_VERBOSE |
+| --[[chat]]    | chat?       | false         | AIA_CHAT |
+| --[[terse]]   | terse?      | false         | AIA_TERSE |
+| --[[debug]]   | debug?      | false         | AIA_DEBUG |
+| --[[verbose]] | verbose?    | false         | AIA_VERBOSE |
 | [[--version]] | version?    | false         | AIA_VERSION |
