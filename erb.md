@@ -92,7 +92,7 @@ This script illustrates how the ERB binding can extend to include external Ruby 
 
 ## Final Warning
 
-As with the shell integration `aia` offers using the `--shell` options the `--erb` options offers both flexibility and power in your prompt engineering.
+Both the `--shell` option and the `--erb` option offer flexibility and great power in your prompt engineering.
 
-: With great power comes great responsibility -- Attributed to Voltaire; popularized by Spider-Man comics (Stan Lee).
+> With great power comes great responsibility -- Attributed to Voltaire; popularized by Spider-Man comics (Stan Lee).
 
