@@ -3,7 +3,7 @@ Every switch option has an associated [[Config Item]] which can be access using 
 | Switch Option | Config Item |
 | ------------- | ----------- |
 | [[--chat]]    | chat? |
-| [[-terse]]    | terse? |
+| [[--terse]]    | terse? |
 | [[--debug]]   | debug? |
 | [[--verbose]] | verbose? |
 | [[--version]] | versone? |
