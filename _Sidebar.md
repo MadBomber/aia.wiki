@@ -1,4 +1,4 @@
-`aia` AI Assistant - a CLI tool
+`aia` AI Assistant
 
 - [[Home]]
 - [[CLI Options]]
