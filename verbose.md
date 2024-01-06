@@ -1,0 +1,1 @@
+The `--verbose` option will send some information to STDOUT beyond the typical output.
