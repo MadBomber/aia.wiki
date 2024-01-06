@@ -1,3 +1,3 @@
 Welcome to the aia wiki!
 
-There are many CliOptions available.
+There are many CLI Options available.
