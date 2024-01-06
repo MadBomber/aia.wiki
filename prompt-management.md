@@ -1,4 +1,5 @@
 ## Prompt Management
+### File System Organization
 
 The `aia` program makes use of the Ruby gem `prompt_manager` to access saved prompts.  The file system storage adapter of the prompt manager is used by the 'aia' program.  This means that all saved prompts reside in a single directory tree on your file system.
 

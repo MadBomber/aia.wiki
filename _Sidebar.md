@@ -1,10 +1,10 @@
 `aia` AI Assistant
 
 - [[Home]]
-- [[help|Usage/Help Summary]]
-- [[CLI Options|Option Details]]
-  - [[Switch Options|Switches]]
-  - [[Value Options|Values]]
+- [Usage/Help Summary](help)
+- [Option Details](CLI Options)
+  - [Switches](Switch Options)
+  - [Values](Value Options)
 - [[CLI Utilities]]
   - [[mods]]
   - [[sgpt]]
@@ -12,14 +12,14 @@
   - [[ripgrep]]
   - [[direnv]]
   - [[just]]
-- [[backend|Backend]]
+- [Backend](backend)
   - [[mods]]
   - [[sgpt]]
 - [[Dynamic Content]]
-  - [[shell|Shell Integration]]
-  - [[erb|Embedded Ruby]]
-- [[workflow order|Workflow]]
-  - [[wo_configuration|Configuration]]
-  - [[wo_dynamic_processing|Dynamic Content Processing]]
-- [[File System Organization](prompt-management)
+  - [Shell Integration](shell)
+  - [Embedded Ruby](erb)
+- [Workflow](workflow order)
+  - [Configuration](wo_configuration)
+  - [Dynamic Content Processing](wo_dynamic_processing)
+- [File System Organization](prompt-management)
 
