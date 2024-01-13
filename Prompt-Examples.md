@@ -1,3 +1,3 @@
 Here are some example prompts.
 
-[chat](prompts/chat.md)
+[chat](prompts/chat.txt)

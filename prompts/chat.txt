@@ -1,0 +1,8 @@
+# aia_wiki/prompts/chat.md
+# Desc: Start a chat session
+#       You might want to use the --terse option to keep
+#       from being overwhelmed by the response.
+
+//config chat? = true
+
+[WHAT]
