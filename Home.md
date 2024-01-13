@@ -9,3 +9,5 @@ A pre-compositional prompt acts as a foundational template, which can be expande
 There are many [[CLI Options]] available.
 
 Other [[CLI Utilities]] are used by the `aia` program to augment its functionality.
+
+See [[Prompt Examples]] for some inspiration.
