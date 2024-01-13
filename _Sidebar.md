@@ -23,5 +23,7 @@
   - [Dynamic Content Processing](wo_dynamic_processing)
 - [File System Organization](prompt-management)
 - [[Examples]]
+  - [ad_hoc](prompts/ad_hoc.txt)
   - [chat](prompts/chat.txt)
+  - more ...
 
