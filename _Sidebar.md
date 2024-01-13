@@ -22,4 +22,6 @@
   - [Configuration](wo_configuration)
   - [Dynamic Content Processing](wo_dynamic_processing)
 - [File System Organization](prompt-management)
+- [[Examples]]
+  - [chat](prompts/chat.txt)
 
