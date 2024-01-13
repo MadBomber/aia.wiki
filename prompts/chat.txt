@@ -1,4 +1,4 @@
-# aia_wiki/prompts/chat.md
+# aia_wiki/prompts/chat.txt
 # Desc: Start a chat session
 #       You might want to use the --terse option to keep
 #       from being overwhelmed by the response.
