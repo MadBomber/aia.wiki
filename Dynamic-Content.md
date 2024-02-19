@@ -4,3 +4,5 @@
 - [[envars]]
 - [[shell commands]]
 - [[embedded ruby]]
+- [[directives]]
+
