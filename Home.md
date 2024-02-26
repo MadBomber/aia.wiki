@@ -10,4 +10,6 @@ There are many [[CLI Options]] available.
 
 Other [[CLI Utilities]] are used by the `aia` program to augment its functionality.
 
+`aia` now supports inherent [[Prompt Sequencing]]
+
 See [[Prompt Examples]] for some inspiration.
