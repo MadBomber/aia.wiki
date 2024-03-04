@@ -1,6 +1,6 @@
 Welcome to the aia wiki!  
 
-Sorry for the mess.  There is a plan to [reorg_the_wiki] so that the primary README file for `aia` can be simplified by pointing its major sections to wiki topics.
+Sorry for the mess.  There is a plan to [[reorg_the_wiki]] so that the primary README file for `aia` can be simplified by pointing its major sections to wiki topics.
 
 The `aia` program is a front-end to several [[backend]] generative AI tools available for the command line.  `aia` enhances these [[backend]] tools by providing [[prompt management]] and pre-compositional templates.
 
