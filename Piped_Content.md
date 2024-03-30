@@ -7,7 +7,7 @@ then you could do something like this:
 
   `curl $URL | aia summarize --no-output_file | less`
 
-The output from the `curl` command is appended to the prompt text contained in the `summarize,txt` file which is then fed into the back end for processing through an LLM.  The response from that LLM process is then forwarded to the common pagger for viewing.
+The output from the `curl` command is appended to the prompt text contained in the `summarize.txt` file which is then fed into the back end for processing through an LLM.  The response from that LLM process is then forwarded to the common pagger for viewing.
 
 
 
