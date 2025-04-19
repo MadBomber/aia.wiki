@@ -9,6 +9,8 @@ AIA began as a tiny script called `aip.rb` in August 2023 to experiment with par
 
 The project grew organically, resulting in a feature-rich but sometimes chaotic codebase—reflecting its experimental roots!
 
+My original vision for AIA was as a support tool to my Simple Quality Analysis (SQA) gem - which has laid dormant since I started working on AIA just waiting for the right moment to come back to life.
+
 ---
 
 For future plans, see [roadmap](roadmap).

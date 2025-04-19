@@ -18,13 +18,16 @@ Welcome to the **AIA Command-Line Utility**! This tool streamlines your interact
 
 AIA leverages the [prompt_manager gem](https://github.com/madbomber/prompt_manager) for prompt management and the [fzf CLI tool](https://github.com/junegunn/fzf) for seamless prompt selection.
 
+Here is a [quick tour of the repository](tour)
+
 ---
 
 ## Quick Links
 
 - [Installation](installation.md)
 - [Configuration](configuration.md)
-- [Prompt Directives](prompt_directives.md)
+- [Prompts Directory](prompts_dir.md)
+- [Directives](prompt_directives.md)
 - [Shell Integration](shell_integration.md)
 - [Embedded Ruby (ERB)](embedded_ruby.md)
 - [Executable Prompts](executable_prompts.md)
