@@ -1,17 +1,39 @@
-Welcome to the aia wiki!  
+# AI Assistant (AIA)
 
-Sorry for the mess.  There is a plan to [[reorg_the_wiki]] so that the primary README file for `aia` can be simplified by pointing its major sections to wiki topics.
+**The prompt is the code!**
 
-The `aia` program is a front-end to several [[backend]] generative AI tools available for the command line.  `aia` enhances these [[backend]] tools by providing [[prompt management]] and pre-compositional templates.
+```plain
+     ,      ,                 AIA is a command-line utility that facilitates
+     (\____/) AI Assistant    interaction with AI models. It automates the
+      (_oo_)   Fancy LLM      management of pre-compositional prompts and
+        (O)     is Online     executes generative AI (Gen-AI) commands on those
+      __||__    \)            prompts. AIA includes enhanced features such as
+    [/______\]  /               * embedded directives * shell integration
+   / \__AI__/ \/                * embedded Ruby       * history management
+  /    /__\                     * interactive chat    * prompt workflows
+ (\   /____\
+```
 
-Pre-compositional templates for prompts using `aia` endows prompt engineers with a significant level of power typically reserved for specialized gen-AI applications. `aia` is a versatile command-line utility, with capabilities limited only by the imagination behind the prompts you create.
+Welcome to the **AIA Command-Line Utility**! This tool streamlines your interaction with AI models, providing advanced prompt management, shell and Ruby integration, interactive chat, and workflow automation—all from your terminal.
 
-A pre-compositional prompt acts as a foundational template, which can be expanded into a fully fleshed-out prompt. This prompt is then handed off to a generative AI processor to be transform into a response that meets your specific requirements.
+AIA leverages the [prompt_manager gem](https://github.com/madbomber/prompt_manager) for prompt management and the [fzf CLI tool](https://github.com/junegunn/fzf) for seamless prompt selection.
 
-There are many [[CLI Options]] available including the support of common [[Piped_Content]] on the command line.
+---
 
-Other [[CLI Utilities]] are used by the `aia` program to augment its functionality.
+## Quick Links
 
-`aia` now supports inherent [[Prompt Sequencing]]
+- [Installation](installation.md)
+- [Configuration](configuration.md)
+- [Prompt Directives](prompt_directives.md)
+- [Shell Integration](shell_integration.md)
+- [Embedded Ruby (ERB)](embedded_ruby.md)
+- [Executable Prompts](executable_prompts.md)
+- [Development](development.md)
+- [Contributing](contributing.md)
+- [History](history.md)
+- [Roadmap](roadmap.md)
+- [License](license.md)
 
-See [[Prompt Examples]] for some inspiration.
+---
+
+Enjoy exploring and automating your AI workflows with AIA!
