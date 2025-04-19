@@ -13,3 +13,10 @@ Or insert content from a file in your home directory:
 ```plaintext
 Given the following constraints $(cat ~/3_laws_of_robotics.txt) determine the best way to instruct my roomba to clean my kids room.
 ```
+
+### Related Topics
+- [Shell Integration](../shell.md)
+- [Shell Command Safety](shell_command_safety.md)
+- [Chat Session Use](chat_session_use.md)
+- [Shell Directive](../shell_directive.md)
+- [Dynamic Content](../Dynamic-Content.md)

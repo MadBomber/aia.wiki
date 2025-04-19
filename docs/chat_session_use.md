@@ -7,3 +7,10 @@ The class I want to chat about refactoring is this one: $(cat my_class.rb)
 ```
 
 That inserts the entire class source file into your follow up prompt. You can continue chatting with you AI Assistant about changes to the class.
+
+### Related Topics
+- [Dynamic Shell Commands](dynamic_shell_commands.md)
+- [Shell Command Safety](shell_command_safety.md)
+- [Shell Integration](../shell.md)
+- [My Most Powerful Prompt](my_most_powerful_prompt.md) - See how to set up a simple chat alias
+- [Directive Syntax](directive_syntax.md) - Using directives in chat sessions

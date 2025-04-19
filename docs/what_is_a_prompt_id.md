@@ -71,3 +71,12 @@ AIA has the ability to define a workflow of prompt IDs with either the //next or
 You could say that instead of the prompt being part of a program, a program can be part of the prompt. **The prompt is the code!**
 
 By using ERB you can make parts of the context/instructions conditional. You can also use ERB to make parts of the context/instructions dynamic for example to pull information from a database or an API.
+
+### Related Topics
+- [Usage](usage.md)
+- [Embedded Parameters](embedded_parameters.md)
+- [Directive Syntax](directive_syntax.md)
+- [Shell Integration](../shell.md)
+- [Embedded Ruby](../erb.md)
+- [Executable Prompts](../executable_prompts.md)
+- [My Most Powerful Prompt](my_most_powerful_prompt.md) - See a simple but effective prompt example

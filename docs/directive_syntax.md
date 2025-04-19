@@ -13,3 +13,10 @@ Supported directives:
 - `pipeline`: Set/Extend/Show the workflow of prompt IDs
 
 When a directive produces output, it is added to the chat context. If there is no output, you are prompted again.
+
+### Related Topics
+- [Prompt Directives](../prompt_directives.md) - Complete documentation on directives
+- [Parameter Shell Substitution](parameter_shell_substitution.md)
+- [Shell Directive](../shell_directive.md)
+- [Ruby Directive](../ruby_directive.md)
+- [Include Directive](../include_directive.md)

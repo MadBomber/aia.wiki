@@ -20,3 +20,9 @@ alias chat='aia --chat --shell --erb --terse'
 
 # rest of the file is the completion function
 ```
+
+### Related Topics
+- [Configuration](../configuration.md) - Complete configuration options
+- [My Most Powerful Prompt](my_most_powerful_prompt.md) - See how the chat alias is used
+- [Shell Integration](../shell.md)
+- [Direnv Integration](../direnv.md) - For project-specific configurations

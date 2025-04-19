@@ -8,6 +8,8 @@
 # - docs/my_most_powerful_prompt.md
 # - docs/chat_session_use.md
 # - docs/embedded_parameters.md
+# - docs/directive_syntax.md
+# - terse.md
 
 [WHAT_NOW_HUMAN]
 
@@ -22,3 +24,7 @@ you type when prompted.
 
 For best results, set up the alias in your shell configuration:
 alias chat='aia ad_hoc --terse --chat --shell --erb'
+
+Example usage:
+$ chat
+[WHAT_NOW_HUMAN]: Explain how to use git rebase in 3 simple steps

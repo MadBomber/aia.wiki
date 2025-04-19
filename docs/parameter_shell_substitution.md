@@ -16,3 +16,10 @@ Try this prompt file:
 
 What does that number mean to you?
 ```
+
+### Related Topics
+- [Embedded Parameters](embedded_parameters.md)
+- [Directive Syntax](directive_syntax.md)
+- [Shell Integration](../shell.md)
+- [Prompt Directives](../prompt_directives.md)
+- [Dynamic Content](../Dynamic-Content.md)
