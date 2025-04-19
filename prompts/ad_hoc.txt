@@ -2,11 +2,23 @@
 # Desc: An Ad Hoc prompt for on the fly consultations
 # 
 # Useful alias as a short-cut:
-#   alias chat='aia ad_hoc --terse --chat'
+#   alias chat='aia ad_hoc --terse --chat --shell --erb'
 #
+# Related documentation:
+# - docs/my_most_powerful_prompt.md
+# - docs/chat_session_use.md
+# - docs/embedded_parameters.md
 
 [WHAT_NOW_HUMAN]
 
 __END__
 
 Everything after the __END__ line is ignored.
+
+This simple prompt is extremely powerful because it allows you to quickly
+ask the AI assistant anything without cluttering your shell history with
+long prompts. The parameter [WHAT_NOW_HUMAN] will be replaced with whatever
+you type when prompted.
+
+For best results, set up the alias in your shell configuration:
+alias chat='aia ad_hoc --terse --chat --shell --erb'
