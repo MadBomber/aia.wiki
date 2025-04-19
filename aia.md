@@ -132,7 +132,6 @@ $(cat path/to/file)
 //pipeline prompt_id_1, prompt_ie_2, prompt_id_3
 
 # Execute some Ruby code
-
 //ruby require 'some_library' # inserts into the context/instructions
 <% some_ruby_things # not inserted into the context %>
 <%= some_other_ruby_things # that are part of the context/instructions %>
@@ -163,7 +162,6 @@ __END__
 
 Everything after the "__END__" line is not part of the context or instructions to
 the LLM.
-```
 
 Comments in a prompt text file are just there to document the prompt.  They are removed before the completed prompt is processed by the LLM.  This reduces token counts; but, more importantly it helps you remember why you structured your prompt they way you did - if you remembered to document your prompt.
 
@@ -175,12 +173,72 @@ You could say that instead of the prompt being part of a program, a program can 
 
 By using ERB you can make parts of the context/instructions conditional. You can also use ERB to make parts of the context/instructions dynamic for example to pull information from a database or an API.
 
-## Embedded Parameters as Placeholders
+### Related Topics
+- [Usage](#usage)
+- [Embedded Parameters](#embedded-parameters-as-placeholders)
+- [Directive Syntax](#directive-syntax)
+- [Shell Integration](#shell-integration-inside-of-a-prompt)
+- [Embedded Ruby](#embedded-ruby-erb)
+- [Executable Prompts](#executable-prompts)
+- [My Most Powerful Prompt](#my-most-powerful-prompt) - See a simple but effective prompt example
 
-In the example prompt text file above I used the default regex to define parameters as all upper case characters plus space, underscore and the vertical pipe enclosed within square brackets. Since the time that I original starting writing AIA I've seen more developers use double curly braces to define parameters. AIA allows you to specify your own regex as a string. If you want the curly brackets use the `--regex` option on the command line like this:
+### Best Practices ??
 
-`--regex '(?-mix:({{[a-zA-Z _|]+}}))'`
+Since the response of one prompt is fed into the next prompt within the sequence instead of having all prompts write their response to the same out file, use these directives inside the associated prompt files:
 
+| Prompt File | Directive |
+| ----------- | --------- |
+| one.txt     | //config out_file one.md |
+| two.txt     | //config out_file two.md |
+| three.txt   | //config out_file three.md |
+| four.txt    | //config out_file four.md |
+
+This way you can see the response that was generated for each prompt in the sequence.
+
+### Example pipeline
+
+TODO: the audio-to-text is still under development.
+
+Suppose you have an audio file of a meeting.  You what to get a transcription of what was said in that meeting.  Sometimes raw transcriptions hide the real value of the recording so you have crafted a pompt that takes the raw transcriptions and does a technical summary with a list of action items.
+
+Create two prompts named transcribe.txt and tech_summary.txt
+
+```bash
+# transcribe.txt
+# Desc: takes one audio file
+# note that there is no "prompt" text only the directive
+
+//config model    whisper-1
+//next            tech_summary
+```
+
+and
+
+```bash
+# tech_summary.txt
+
+//config model    gpt-4o-mini
+//config out_file meeting_summary.md
+
+Review the raw transcript of a technical meeting,
+summarize the discussion and
+note any action items that were generated.
+
+Format your response in markdown.
+```
+
+Now you can do this:
+
+```bash
+aia transcribe my_tech_meeting.m4a
+```
+
+You summary of the meeting is in the file `meeting_summary.md`
+
+### Related Topics
+- [Directive Syntax](#directive-syntax)
+- [Configuration Flexibility](#configuration-flexibility)
+- [Prompt Directives](#prompt-directives)
 
 ## Usage
 
@@ -189,6 +247,32 @@ The usage report is obtained with either `-h` or `--help` options.
 ```bash
 aia --help
 ```
+
+### Basic Usage Examples
+
+```bash
+# Process a prompt file
+aia my_prompt
+
+# Use a specific role
+aia -r ruby_expert my_prompt
+
+# Start a chat session
+aia --chat
+
+# Process a prompt with shell integration
+aia --shell my_prompt
+
+# Use a specific output file
+aia -o output.md my_prompt
+```
+
+### Related Topics
+- [What is a Prompt ID?](#what-is-a-prompt-id)
+- [Configuration](#configuration-options)
+- [CLI Options](#prompt-directives)
+- [Switch Options](#prompt-directives)
+- [Value Options](#prompt-directives)
 
 ## Configuration Options
 
@@ -251,9 +335,23 @@ In this scenario, the model used will be "gpt-4o-mini". However, you can overrid
 
 If you do not like the default regex used to identify parameters within the prompt text, don't worry there is a way to configure it using the `--regex` option.
 
+### Related Topics
+- [Configuration](#configuration-options)
+- [Expandable Configuration](#expandable-configuration)
+- [My Configuration](#my-configuration)
+- [Directive Syntax](#directive-syntax)
+- [Direnv Integration](#direnv-integration)
+
 ### Expandable Configuration
 
 The configuration options are expandable through a config file, allowing you to add custom entries. For example, you can define a custom configuration item like "xyzzy" in your config file. This value can then be accessed in your prompts using `AIA.config.xyzzy` within a `//ruby` directive or an ERB block, enabling dynamic prompt generation based on your custom configurations.
+
+### Related Topics
+- [Configuration](#configuration-options)
+- [Configuration Flexibility](#configuration-flexibility)
+- [Ruby Directive](#embedded-ruby-erb)
+- [Embedded Ruby](#embedded-ruby-erb)
+- [Directive Syntax](#directive-syntax)
 
 ## Shell Integration inside of a Prompt
 
@@ -579,10 +677,9 @@ aia transcribe my_tech_meeting.m4a
 
 You summary of the meeting is in the file `meeting_summary.md`
 
-
 ## All About ROLES
 
-### The --roles_prefix (AIA_ROLES_PREFIX)
+### The --roles\_prefix (AIA\_ROLES\_PREFIX)
 
 The second kind of prompt is called a role (aka system prompt). Sometimes the role is incorporated into the instruction. For example, "As a magician make a rabbit appear out of a hat." To reuse the same role in multiple prompts, AIA encourages you to designate a special subdirectory for prompts that are specific to personification - roles.
 
@@ -595,12 +692,12 @@ The `--role` option is used to identify a personification prompt within your rol
 For example consider:
 
 ```bash
-aia -r ruby refactor my_class.rb
+aia -r ruby_expert my_prompt
 ```
 
-The role ID is `ruby` the prompt ID is `refactor` and my_class.rb is a context file.
+The role ID is `ruby_expert` the prompt ID is `my_prompt`.
 
-Within the roles directory the contents of the text file `ruby.txt` will be pre-pre-pended to the contents of the `refactor.txt` file from the prompts directory to produce a complete prompt.  That complete prompt will have any parameters followed by directives processed before sending the combined prompt text and the content of the context file to the LLM.
+Within the roles directory the contents of the text file `ruby_expert.txt` will be pre-pre-pended to the contents of the `my_prompt.txt` file from the prompts directory to produce a complete prompt.  That complete prompt will have any parameters followed by directives processed before sending the combined prompt text to the LLM.
 
 Note that `--role` is just a way of saying add this prompt text file to the front of this other prompt text file.  The contents of the "role" prompt could be anything.  It does not necessarily have be an actual role.
 
@@ -691,7 +788,11 @@ alias chat='aia --chat --shell --erb --terse'
 # rest of the file is the completion function
 ```
 
-
+### Related Topics
+- [Configuration](#configuration-options) - Complete configuration options
+- [My Most Powerful Prompt](#my-most-powerful-prompt) - See how the chat alias is used
+- [Shell Integration](#shell-integration-inside-of-a-prompt)
+- [Direnv Integration](#direnv-integration) - For project-specific configurations
 
 ## Executable Prompts
 

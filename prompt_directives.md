@@ -46,7 +46,7 @@ Directives can be used interactively in chat mode, allowing dynamic context chan
 ---
 
 For more details on each directive, see:
-- [shell_integration.md](shell_integration.md)
-- [embedded_ruby.md](embedded_ruby.md)
-- [configuration.md](configuration.md)
-- [include_directive.md](include_directive.md)
+- [shell_integration](shell_integration)
+- [embedded_ruby](embedded_ruby)
+- [configuration](configuration)
+- [include_directive](include_directive)

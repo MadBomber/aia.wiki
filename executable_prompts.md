@@ -49,5 +49,5 @@ You can pipe the output to other CLI tools, e.g.:
 
 ---
 
-For more on prompt management, see [prompt_management.md](prompt_management.md).
-For advanced chaining, see [prompt_directives.md](prompt_directives.md).
+For more on prompt management, see [prompt_management](prompt_management).
+For advanced chaining, see [prompt_directives](prompt_directives).
