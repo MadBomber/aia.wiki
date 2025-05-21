@@ -1,4 +1,4 @@
-3# AI Assistant (AIA)
+# AI Assistant (AIA)
 
 **The prompt is the code!**
 
@@ -11,7 +11,7 @@
     [/______\]  /               * embedded directives * shell integration
    / \__AI__/ \/                * embedded Ruby       * history management
   /    /__\                     * interactive chat    * prompt workflows
- (\   /____\
+ (\   /____\                    # supports RubyLLM::Tool integration
 ```
 
 AIA leverages the [prompt_manager gem](https://github.com/madbomber/prompt_manager) to manage prompts. It utilizes the [CLI tool fzf](https://github.com/junegunn/fzf) for prompt selection.
@@ -141,7 +141,7 @@ Tell me how to do something for a $(uname -s) platform that would rename all
 of the files in the directory $MY_DIRECTORY to have a prefix of for its filename
 that is [PREFIX] and a ${SUFFIX}
 
-<!-- 
+<!--
   directives, ERB blocks and other junk can be used
   anywhere in the file mixing dynamic context/instructions with
   the static stuff.
@@ -257,7 +257,7 @@ The configuration options are expandable through a config file, allowing you to 
 
 ## Shell Integration inside of a Prompt
 
-Using the option `--shell` enables AIA to access your terminal's shell environment from inside the prompt text.
+AIA can access your terminal's shell environment from inside the prompt text.
 
 #### Dynamic Shell Commands
 
@@ -281,7 +281,7 @@ The catchphrase "the prompt is the code" within AIA means that you have the powe
 
 #### Chat Session Use
 
-When you use the `--shell` option to start a chat session, shell integration is available in your follow up prompts. Suppose you started a chat session (--chat) using a role of "Ruby Expert" expecting to chat about changes that could be made to a specific class BUT you forgot to include the class source file as part of the context when you got started. You could enter this as your follow up prompt to keep going:
+Shell integration is available in your follow up prompts in a chat loop. Suppose you started a chat session (--chat) using a role of "Ruby Expert" expecting to chat about changes that could be made to a specific class BUT you forgot to include the class source file as part of the context when you got started. You could enter this as your follow up prompt to keep going:
 
 ```plaintext
 The class I want to chat about refactoring is this one: $(cat my_class.rb)
@@ -291,9 +291,9 @@ That inserts the entire class source file into your follow up prompt. You can co
 
 ## *E*mbedded *R*u*B*y (ERB)
 
-The inclusion of dynamic content through the shell integration provided by the `--shell` option is significant. AIA also provides the full power of embedded Ruby code processing within the prompt text.
+The inclusion of dynamic content through the shell integration is significant. AIA also provides the full power of embedded Ruby code processing within the prompt text.
 
-The `--erb` option turns the prompt text file into a fully functioning ERB template. The [Embedded Ruby (ERB) template syntax (2024)](https://bophin-com.ngontinh24.com/article/language-embedded-ruby-erb-template-syntax) provides a good overview of the syntax and power of ERB.
+ERB integration turns the prompt text file into a fully functioning ERB template. The [Embedded Ruby (ERB) template syntax (2024)](https://bophin-com.ngontinh24.com/article/language-embedded-ruby-erb-template-syntax) provides a good overview of the syntax and power of ERB.
 
 Most websites that have information about ERB will give examples of how to use ERB to generate dynamic HTML content for web-based applications. That is a common use case for ERB. AIA on the other hand uses ERB to generate dynamic prompt text for LLM processing.
 
@@ -388,7 +388,7 @@ Example:
 //include path_to_file
 ```
 
-The `path_to_file` can be either absolute or relative.  If it is relative, it is achored at the PWD.  If the `path_to_file` includes envars, the `--shell` CLI option must be used to replace the envar in the directive with its actual value.
+The `path_to_file` can be either absolute or relative.  If it is relative, it is achored at the PWD.
 
 The file that is included will have any comments or directives excluded.  It is expected that the file will be a text file so that its content can be pre-pended to the existing prompt; however, if the file is a source code file (ex: file.rb) the source code will be included HOWEVER any comment line or line that starts with "//" will be excluded.
 
@@ -685,8 +685,6 @@ export AIA_MODEL=gpt-4o-mini
 # Not a default.  Invokes spinner.  If not true then there is no spinner
 # for feedback while waiting for the LLM to respond.
 export AIA_VERBOSE=true
-
-alias chat='aia --chat --shell --erb --terse'
 
 # rest of the file is the completion function
 ```

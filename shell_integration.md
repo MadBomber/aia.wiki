@@ -19,16 +19,6 @@ $(shell command)
 Reference environment variables in your prompts:
 - `$USER` or `${USER}`
 
-## Enabling Shell Integration
-
-- Use the `--shell` option:
-  ```bash
-  aia my_prompt --shell
-  ```
-- Or set the environment variable:
-  ```bash
-  export AIA_SHELL=true
-  ```
 
 ## Use Cases
 - Tailor prompts to specific platforms

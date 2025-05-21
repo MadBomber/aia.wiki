@@ -33,6 +33,23 @@ AIA leverages the [prompt_manager gem](https://github.com/madbomber/prompt_manag
 - [History](history.md)
 - [Roadmap](roadmap.md)
 - [License](license.md)
+- [Dynamic Content](Dynamic-Content.md)
+- [My Most Powerful Prompt](my_most_powerful_prompt.md)
+- [RubyLLM::Tool Support](rubyllm_tool_support.md)
+- [Piped Content](Piped_Content.md)
+- [Local Model Registry Refresh](local_model_registry_refresh.md)
+- [Examples](Examples.md)
+- [Shell Directive](shell_directive.md)
+- [Ruby Directive](ruby_directive.md)
+- [Terse Option](terse.md)
+- [Switch Options](Switch-Options.md)
+- [Value Options](Value-Options.md)
+- [CLI Options](CLI-Options.md)
+- [Version](version.md)
+- [Fuzzy](fuzzy.md)
+- [Ripgrep](ripgrep.md)
+- [Fzf](fzf.md)
+- [Direnv](direnv.md)
 
 ---
 
