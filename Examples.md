@@ -14,8 +14,8 @@ Here are some examples of prompts for your inspiration.
 # Basic usage
 aia ad_hoc
 
-# Chat session with shell integration
-aia --chat --shell
+# Start an interactive chat session
+aia --chat
 
 # Using a role with a prompt
 aia -r ruby_expert refactor my_class.rb

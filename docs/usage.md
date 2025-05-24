@@ -18,8 +18,8 @@ aia -r ruby_expert my_prompt
 # Start a chat session
 aia --chat
 
-# Process a prompt with shell integration
-aia --shell my_prompt
+# Process a prompt with erb and shell integration
+aia my_prompt
 
 # Use a specific output file
 aia -o output.md my_prompt

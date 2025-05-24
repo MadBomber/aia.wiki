@@ -1,4 +1,4 @@
-The `--erb` options has been discontinued.  ERB integration like shell integration is now turned on all the time.
+ERB integration like shell integration is now turned on all the time.
 
 ERB integration allows the `aia` to run embedded Ruby code within the prompt text file.
 
@@ -30,7 +30,7 @@ ERB boasts numerous powerful features:
 
 In Ruby — and ERB by extension — the 'binding' refers to the execution context, the sphere where Ruby objects bind to values. It's the scope within which Ruby objects are accessible; objects outside the binding remain out of reach.
 
-With the `--erb` option in `aia`, the binding for Ruby code in a prompt text file is confined to the file itself. You can define anything from scalar values to arrays and hashes, as well as methods or any other Ruby object type you might need. There is great freedom, yet the binding keeps a firm boundary — if an object is undefined within the prompt text, it remains inaccessible.
+With ERB integration the binding for Ruby code in a prompt text file is confined to the file itself. You can define anything from scalar values to arrays and hashes, as well as methods or any other Ruby object type you might need. There is great freedom, yet the binding keeps a firm boundary — if an object is undefined within the prompt text, it remains inaccessible.
 
 For a detailed exploration of the ERB syntax, refer to [this comprehensive guide](https://www.puppet.com/docs/puppet/latest/lang_template_erb.html).
 
