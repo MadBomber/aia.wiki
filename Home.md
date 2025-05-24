@@ -11,7 +11,7 @@
     [/______\]  /               * embedded directives * shell integration
    / \__AI__/ \/                * embedded Ruby       * history management
   /    /__\                     * interactive chat    * prompt workflows
- (\   /____\
+ (\   /____\                    # supports RubyLLM::Tool integration
 ```
 
 Welcome to the **AIA Command-Line Utility**! This tool streamlines your interaction with AI models, providing advanced prompt management, shell and Ruby integration, interactive chat, and workflow automation—all from your terminal.
