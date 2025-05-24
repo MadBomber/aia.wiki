@@ -4,6 +4,8 @@ AIA allows you to create prompts that are themselves executable files, enabling 
 
 ## Making a Prompt Executable
 
+See [The "run" Prompt ID](run.md) for more details.
+
 1. Add a shebang line to your prompt file:
    ```bash
    #!/usr/bin/env aia run --no-out_file
