@@ -1,6 +1,8 @@
 # Shell Integration
 
-The `--shell` option is a very powerful tool in your prompt engineering. It enables the `aia` program to do two things that it normally does not do:
+The `--shell` option has been discontinued.  Shell integration like ERB integration is now turned on all the time.
+
+The AIA shell integraztion is a very powerful tool in your prompt engineering. It enables the `aia` program to do two things that it normally does not do:
 
 1) Access the value of system environment variables (envars) that have the pattern of `$USER` or `${USER}` - the envar must be in all uppercase.
 

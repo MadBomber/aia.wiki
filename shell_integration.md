@@ -19,16 +19,6 @@ $(shell command)
 Reference environment variables in your prompts:
 - `$USER` or `${USER}`
 
-## Enabling Shell Integration
-
-- Use the `--shell` option:
-  ```bash
-  aia my_prompt --shell
-  ```
-- Or set the environment variable:
-  ```bash
-  export AIA_SHELL=true
-  ```
 
 ## Use Cases
 - Tailor prompts to specific platforms
@@ -40,5 +30,5 @@ With great power comes great responsibility! Shell integration can execute any c
 
 ---
 
-For more on embedding Ruby, see [embedded_ruby](embedded_ruby).
-For directive usage, see [prompt_directives](prompt_directives).
+For more on embedding Ruby, see [embedded_ruby.md](embedded_ruby.md).
+For directive usage, see [prompt_directives.md](prompt_directives.md).

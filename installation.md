@@ -29,4 +29,4 @@ You can change this location with the `--prompts_dir` option or by setting the `
 
 ---
 
-For more configuration options, see [configuration](configuration).
+For more configuration options, see [configuration.md](configuration.md).

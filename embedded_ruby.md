@@ -2,12 +2,6 @@
 
 AIA supports Embedded Ruby (ERB) in prompt files, allowing you to generate dynamic prompt content using Ruby code.
 
-## Enabling ERB
-
-- Use the `--erb` option:
-  ```bash
-  aia my_prompt --erb
-  ```
 
 ## ERB Syntax
 - `<% ruby code %>` — Executes Ruby code (no output)
@@ -38,5 +32,5 @@ ERB can execute arbitrary Ruby code. Only use trusted prompt files.
 
 ---
 
-For more on directives, see [prompt_directives](prompt_directives).
-For shell integration, see [shell_integration](shell_integration).
+For more on directives, see [prompt_directives.md](prompt_directives.md).
+For shell integration, see [shell_integration.md](shell_integration.md).

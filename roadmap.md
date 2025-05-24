@@ -5,4 +5,4 @@
 
 ---
 
-For project history, see [history](history).
+For project history, see [history.md](history.md).

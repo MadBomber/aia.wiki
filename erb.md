@@ -1,10 +1,12 @@
-The `--erb` options allows the `aia` to run embedded Ruby code within the prompt text file.
+The `--erb` options has been discontinued.  ERB integration like shell integration is now turned on all the time.
 
-The `--erb` option turns the prompt text file into a fully functioning ERB template. The [Embedded Ruby (ERB) template syntax (2024)](https://bophin-com.ngontinh24.com/article/language-embedded-ruby-erb-template-syntax) provides a good overview of the syntax and power of ERB.
+ERB integration allows the `aia` to run embedded Ruby code within the prompt text file.
+
+ERB integration turns the prompt text file into a fully functioning ERB template. The [Embedded Ruby (ERB) template syntax (2024)](https://bophin-com.ngontinh24.com/article/language-embedded-ruby-erb-template-syntax) provides a good overview of the syntax and power of ERB.
 
 ## Harnessing Ruby's Capabilities
 
-Ruby ERB (Embedded Ruby) is a system designed for interweaving Ruby code with text documents. This is especially useful for content that requires dynamic generation such as text files that undergo computation or data incorporation. 
+Ruby ERB (Embedded Ruby) is a system designed for interweaving Ruby code with text documents. This is especially useful for content that requires dynamic generation such as text files that undergo computation or data incorporation.
 
 ERB boasts numerous powerful features:
 
@@ -39,7 +41,7 @@ Ruby code embedding with ERB offers two main patterns:
 - `<% ruby code %>` for code execution only.
 - `<%= ruby code %>` for code execution with output.
 
-Both patterns support multi-line Ruby code; you're not constrained to a single line. 
+Both patterns support multi-line Ruby code; you're not constrained to a single line.
 
 Using the first pattern, `<% ... %>`, you define Ruby objects within the binding — setting variable values, declaring methods, and so forth — without generating any output to the prompt text.  After execution the ERB block is removed from the prompt text.
 
@@ -73,7 +75,7 @@ By nature, large language models (LLMs) have a historical cut-off for training d
 <%
   require 'alphavantagerb'
   stock_info      = Alphavantage::Stock.new(
-                      symbol: 'AAPL', 
+                      symbol: 'AAPL',
                       key:    "your api key").quote
   current_price   = stock_info.price
   change          = stock_info.change
@@ -92,7 +94,10 @@ This script illustrates how the ERB binding can extend to include external Ruby 
 
 ## Final Warning
 
-Both the `--shell` option and the `--erb` option offer flexibility and great power in your prompt engineering.
+Both the ERB and Shell integration offer flexibility and great power in your prompt engineering.
 
 > With great power comes great responsibility -- Attributed to Voltaire; popularized by Spider-Man comics (Stan Lee).
 
+I would say its more like this:
+
+> With great power and fexibility comes an even greater number of ways to really screw things up.  So be careful and don't shoot yourself in the foot.

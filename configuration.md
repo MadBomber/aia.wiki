@@ -42,4 +42,4 @@ You can set options in three ways:
 - Command-line arguments override environment variables.
 - Environment variables override prompt file defaults.
 
-For advanced configuration, see [prompt_directives](prompt_directives) and [shell_integration](shell_integration).
+For advanced configuration, see [prompt_directives.md](prompt_directives.md) and [shell_integration.md](shell_integration.md).
