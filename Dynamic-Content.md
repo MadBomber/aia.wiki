@@ -1,6 +1,6 @@
 # Dynamic Content
 
-`aia` supports the insertion of dynamic content into prompts using several different techniques.
+AIA supports the insertion of dynamic content into prompts using several different techniques.
 
 - [Embedded Parameters](docs/embedded_parameters.md) - Define placeholders in your prompts
 - [Environment Variables](shell.md) - Use system environment variables
@@ -12,4 +12,3 @@ See also:
 - [Shell Command Safety](docs/shell_command_safety.md)
 - [Chat Session Use](docs/chat_session_use.md)
 - [Parameter Shell Substitution](docs/parameter_shell_substitution.md)
-

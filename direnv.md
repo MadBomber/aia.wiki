@@ -39,6 +39,4 @@ aia advise_me_on article_20240105.md
 
 You are reusing the same prompt but because `$AIA_SHELL` and `$ROLE` envars are set, the prompt returns different responses because the context of the prompt is different.
 
-Recall that setting `$AIA_SHELL` to true is the same as if you used the `--shell` option on the `aia` execution.  It enables the prompt text to have envars replaced with their value.
-
-
+Recall that setting `$AIA_SHELL` to true is the same as if you used the `--shell` option on the AIA execution.  It enables the prompt text to have envars replaced with their value.

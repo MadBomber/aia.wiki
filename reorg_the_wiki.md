@@ -19,7 +19,7 @@ Given the extensive content and the nature of the document, breaking the README.
 3. **Roles and Personifications**: How to use and customize roles for various prompts.
 
 ### Directives and Commands
-1. **Understanding Directives**: A detailed look at AIA-specific directives and backend directive commands.
+1. **Understanding Directives**: A detailed look at AIA-specific directive commands.
 2. **List of Commands**: Comprehensive listing and descriptions of commands that can be used in AIA.
 
 ### Integrations
@@ -39,4 +39,3 @@ Given the extensive content and the nature of the document, breaking the README.
 - **License**: Information regarding AIA’s licensing and terms of use.
 
 By breaking down the README.md into these specific sections within a wiki, users can easily navigate to the information they need without being overwhelmed. Each section should start with a brief introduction of its content, followed by detailed instructions, examples, or descriptions as appropriate. The organization into specific, focused topics also makes it easier to keep the documentation up to date, as only individual pages will need revising when updates occur rather than the entire document.
-

@@ -1,6 +1,6 @@
 ERB integration like shell integration is now turned on all the time.
 
-ERB integration allows the `aia` to run embedded Ruby code within the prompt text file.
+ERB integration allows AIA to run embedded Ruby code within the prompt text file.
 
 ERB integration turns the prompt text file into a fully functioning ERB template. The [Embedded Ruby (ERB) template syntax (2024)](https://bophin-com.ngontinh24.com/article/language-embedded-ruby-erb-template-syntax) provides a good overview of the syntax and power of ERB.
 

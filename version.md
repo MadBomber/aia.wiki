@@ -1,1 +1,1 @@
-The `--version` will print the current version of the `aia` program to STDOUT then exit.
+The `--version` will print the current version of the AIA program to STDOUT then exit.

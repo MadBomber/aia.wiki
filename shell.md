@@ -2,7 +2,7 @@
 
 The `--shell` option has been discontinued.  Shell integration like ERB integration is now turned on all the time.
 
-The AIA shell integraztion is a very powerful tool in your prompt engineering. It enables the `aia` program to do two things that it normally does not do:
+The AIA shell integraztion is a very powerful tool in your prompt engineering. It enables the AIA program to do two things that it normally does not do:
 
 1) Access the value of system environment variables (envars) that have the pattern of `$USER` or `${USER}` - the envar must be in all uppercase.
 
@@ -10,7 +10,7 @@ The AIA shell integraztion is a very powerful tool in your prompt engineering. I
 
 The use of envars within a prompt text file is similar to the use of parameters (aka keywords) in that the prompt text is dynamically changed to include their value. The difference is and the power of using envars lies in the bypassing of asking you for a value.
 
-When using a keyword, for example `[ROLE]`, the `aia` program shows you the name of the parameter in your terminal and asks for a value to use as its replacement. When you use an envar it already has a value so `aia` does not have to enter an interactive mode. It just takes the value of the envar, replaces it in the prompt text and continues with its processing.
+When using a keyword, for example `[ROLE]`, the AIA program shows you the name of the parameter in your terminal and asks for a value to use as its replacement. When you use an envar it already has a value so AIA does not have to enter an interactive mode. It just takes the value of the envar, replaces it in the prompt text and continues with its processing.
 
 ## Shell Command Execution
 

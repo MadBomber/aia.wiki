@@ -1,4 +1,4 @@
-Prompt compositional directives are those whose which add additional text to the prompt before it is sent to the backend for processing through the LLM.  Currently there are three such directives:
+Prompt compositional directives are those which add additional text to the prompt before it is sent to the LLM for processing.  Currently there are three such directives:
 
 [[include_directive]]
 - //include path_to_file
@@ -8,4 +8,3 @@ Prompt compositional directives are those whose which add additional text to the
 
 [[shell_directive]]
 - //shell command
-

@@ -2,7 +2,7 @@ Sometimes its just necessary to run a sequence of prompts.  "Why? isn't that the
 
 One use case might be to have an audio file trascribed into a transcript.  The next prompt would be to take the transcript and do a summary of the conversation.
 
-Another use case may be that your prompts or context files are busting the token count limits of the backend models either on input or on output.  By using a multi-step prompt sequence each prompt/response cycles stays within the token limits of the models you are using.
+Another use case may be that your prompts or context files are busting the token count limits of the LLM either on input or on output.  By using a multi-step prompt sequence each prompt/response cycles stays within the token limits of the models you are using.
 
 Knowing that you can get lies from an LLM, maybe you send the same prompt to two different models in two different prompt files.  Then you use a third prompt to compare the responses of the first two to note the differences are to find authorative references which can be checked.  After all, as a lawer you never want to give a brief to the judge that has made up references for cases that are fake.  Right?  If course right!
 
@@ -67,7 +67,7 @@ what are the current xyzzy?
 
 Then in the `analyze.txt` prompt file you might have something line this:
 ```
-<% 
+<%
  current_info = File.open('current_info.md','r').read
  if current_info.includes?('something')
 %>
@@ -80,8 +80,3 @@ Then in the `analyze.txt` prompt file you might have something line this:
 
 format your response as a power point presentation.
 ```
-
-
-
-
-

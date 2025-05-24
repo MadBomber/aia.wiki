@@ -7,7 +7,7 @@ The `aia` program makes use of the Ruby gem `prompt_manager` to access saved pro
 
 You can change this location in two ways.
 
-- the `--prompts_dir path/to/directory` option allows for changing the location from one invokation of the `aia` program to the next.
+- the `--prompts_dir path/to/directory` option allows for changing the location from one invokation of AIA to the next.
 - using the system environment variable (envar) `$AIA_PROMPTS_DIR`
 
 When combined with the CLI utility `[[direnv]]` the use of the `$AIA_PROMPTS_DIR` becomes very powerful.  It allows you to have multiple directories in your file system where each is tied to a different project or context.
@@ -28,7 +28,7 @@ The text file can consist of:
 - [[shell commands]] to provide dynamic content
 - [[embedded ruby]] to provide dynamic content and conditional processing
 
-The `aia` takes all of these things from the prompt text file and generates a plain text prompt to be sent to the [[backend]] for a response.
+AIA takes all of these things from the prompt text file and generates a plain text prompt to be sent to the LLM for a response.
 
 ### Prompt JSON File
 
