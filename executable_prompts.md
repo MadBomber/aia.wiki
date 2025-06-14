@@ -4,7 +4,7 @@ AIA allows you to create prompts that are themselves executable files, enabling 
 
 ## Making a Prompt Executable
 
-See [The "run" Prompt ID](run.md) for more details.
+See [The "run" Prompt ID](run) for more details.
 
 1. Add a shebang line to your prompt file:
    ```bash
@@ -51,5 +51,5 @@ You can pipe the output to other CLI tools, e.g.:
 
 ---
 
-For more on prompt management, see [prompt_management.md](prompt_management.md).
-For advanced chaining, see [prompt_directives.md](prompt_directives.md).
+For more on prompt management, see [prompt_management.md](prompt_management).
+For advanced chaining, see [prompt_directives.md](prompt_directives).

@@ -15,8 +15,8 @@ Given the following constraints $(cat ~/3_laws_of_robotics.txt) determine the be
 ```
 
 ### Related Topics
-- [Shell Integration](../shell.md)
-- [Shell Command Safety](shell_command_safety.md)
-- [Chat Session Use](chat_session_use.md)
-- [Shell Directive](../shell_directive.md)
-- [Dynamic Content](../Dynamic-Content.md)
+- [Shell Integration](../shell)
+- [Shell Command Safety](shell_command_safety)
+- [Chat Session Use](chat_session_use)
+- [Shell Directive](../shell_directive)
+- [Dynamic Content](../Dynamic-Content)

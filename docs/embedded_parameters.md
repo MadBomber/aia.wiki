@@ -5,7 +5,7 @@ In the example prompt text file above I used the default regex to define paramet
 `--regex '(?-mix:({{[a-zA-Z _|]+}}))'`
 
 ### Related Topics
-- [Parameter Shell Substitution](parameter_shell_substitution.md)
-- [Dynamic Content](../Dynamic-Content.md)
-- [What is a Prompt ID?](what_is_a_prompt_id.md)
-- [My Most Powerful Prompt](my_most_powerful_prompt.md) - See a simple but effective use of parameters
+- [Parameter Shell Substitution](parameter_shell_substitution)
+- [Dynamic Content](../Dynamic-Content)
+- [What is a Prompt ID?](what_is_a_prompt_id)
+- [My Most Powerful Prompt](my_most_powerful_prompt) - See a simple but effective use of parameters

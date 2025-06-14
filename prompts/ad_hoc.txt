@@ -20,5 +20,5 @@ long prompts. The parameter [WHAT_NOW_HUMAN] will be replaced with whatever
 you type when prompted.
 
 Example usage:
-$ chat
+$ aia ad_hoc
 [WHAT_NOW_HUMAN]: Explain how to use git rebase in 3 simple steps

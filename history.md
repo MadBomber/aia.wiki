@@ -11,5 +11,5 @@ The project grew organically, resulting in a feature-rich but sometimes chaotic 
 
 ---
 
-For future plans, see [roadmap.md](roadmap.md).
-For licensing, see [license.md](license.md).
+For future plans, see [roadmap.md](roadmap).
+For licensing, see [license.md](license).

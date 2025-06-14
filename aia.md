@@ -16,7 +16,7 @@
 
 AIA leverages the [prompt_manager gem](https://github.com/madbomber/prompt_manager) to manage prompts. It utilizes the [CLI tool fzf](https://github.com/junegunn/fzf) for prompt selection.
 
-**Most Recent Change**: Refer to the [Changelog](CHANGELOG.md)
+**Most Recent Change**: Refer to the [Changelog](CHANGELOG)
 
 **Notable Recent Changes:**
 - **Directive Processing in Chat and Prompts:** You can now use directives in chat sessions and prompt files with the syntax: `//command args`. Supported directives include:

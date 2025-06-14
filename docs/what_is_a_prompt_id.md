@@ -38,7 +38,7 @@ Tell me how to do something for a $(uname -s) platform that would rename all
 of the files in the directory $MY_DIRECTORY to have a prefix of for its filename
 that is [PREFIX] and a ${SUFFIX}
 
-<!-- 
+<!--
   directives, ERB blocks and other junk can be used
   anywhere in the file mixing dynamic context/instructions with
   the static stuff.
@@ -73,10 +73,10 @@ You could say that instead of the prompt being part of a program, a program can 
 By using ERB you can make parts of the context/instructions conditional. You can also use ERB to make parts of the context/instructions dynamic for example to pull information from a database or an API.
 
 ### Related Topics
-- [Usage](usage.md)
-- [Embedded Parameters](embedded_parameters.md)
-- [Directive Syntax](directive_syntax.md)
-- [Shell Integration](../shell.md)
-- [Embedded Ruby](../erb.md)
-- [Executable Prompts](../executable_prompts.md)
-- [My Most Powerful Prompt](my_most_powerful_prompt.md) - See a simple but effective prompt example
+- [Usage](usage)
+- [Embedded Parameters](embedded_parameters)
+- [Directive Syntax](directive_syntax)
+- [Shell Integration](../shell)
+- [Embedded Ruby](../erb)
+- [Executable Prompts](../executable_prompts)
+- [My Most Powerful Prompt](my_most_powerful_prompt) - See a simple but effective prompt example

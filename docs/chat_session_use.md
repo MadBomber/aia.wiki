@@ -11,8 +11,8 @@ That inserts the entire class source file into your follow up prompt. You can co
 The directive `//include my_class.rb` does the same thing - inserts the content of the specified file into the prompt context.
 
 ### Related Topics
-- [Dynamic Shell Commands](dynamic_shell_commands.md)
-- [Shell Command Safety](shell_command_safety.md)
-- [Shell Integration](../shell.md)
-- [My Most Powerful Prompt](my_most_powerful_prompt.md) - See how to set up a simple chat alias
-- [Directive Syntax](directive_syntax.md) - Using directives in chat sessions
+- [Dynamic Shell Commands](dynamic_shell_commands)
+- [Shell Command Safety](shell_command_safety)
+- [Shell Integration](../shell)
+- [My Most Powerful Prompt](my_most_powerful_prompt) - See how to set up a simple chat alias
+- [Directive Syntax](directive_syntax) - Using directives in chat sessions

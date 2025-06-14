@@ -39,8 +39,8 @@ You could also create an executable prompt file like this:
 Where the `run` prompt ID has a `run.txt` file in the prompt directory that is basically empty. Or maybe `run.txt` has some prompt instructions for how to run the prompt - some kind of meta-thinking instructions.
 
 ### Related Topics
-- [Embedded Parameters](docs/embedded_parameters.md)
-- [Chat Session Use](docs/chat_session_use.md)
-- [Executable Prompts](executable_prompts.md)
-- [My Configuration](docs/my_configuration.md)
-- [Terse Option](terse.md)
+- [Embedded Parameters](docs/embedded_parameters)
+- [Chat Session Use](docs/chat_session_use)
+- [Executable Prompts](executable_prompts)
+- [My Configuration](docs/my_configuration)
+- [Terse Option](terse)

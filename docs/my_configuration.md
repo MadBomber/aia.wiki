@@ -22,7 +22,7 @@ alias chat='aia --chat --shell --erb --terse'
 ```
 
 ### Related Topics
-- [Configuration](../configuration.md) - Complete configuration options
-- [My Most Powerful Prompt](my_most_powerful_prompt.md) - See how the chat alias is used
-- [Shell Integration](../shell.md)
-- [Direnv Integration](../direnv.md) - For project-specific configurations
+- [Configuration](../configuration) - Complete configuration options
+- [My Most Powerful Prompt](my_most_powerful_prompt) - See how the chat alias is used
+- [Shell Integration](../shell)
+- [Direnv Integration](../direnv) - For project-specific configurations

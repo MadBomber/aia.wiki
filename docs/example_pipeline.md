@@ -39,7 +39,7 @@ aia transcribe my_tech_meeting.m4a
 You summary of the meeting is in the file `meeting_summary.md`
 
 ### Related Topics
-- [Best Practices](best_practices.md)
-- [Directive Syntax](directive_syntax.md)
-- [Configuration Flexibility](configuration_flexibility.md)
-- [Prompt Directives](../prompt_directives.md)
+- [Best Practices](best_practices)
+- [Directive Syntax](directive_syntax)
+- [Configuration Flexibility](configuration_flexibility)
+- [Prompt Directives](../prompt_directives)

@@ -31,9 +31,9 @@ To recap you can use this shell integration in your prompt text files to:
 3) Really mess things up, so be careful!
 
 ## Related Topics
-- [Dynamic Shell Commands](docs/dynamic_shell_commands.md)
-- [Shell Command Safety](docs/shell_command_safety.md)
-- [Chat Session Use](docs/chat_session_use.md)
-- [Shell Directive](shell_directive.md)
-- [Piped Content](Piped_Content.md)
-- [Direnv Integration](direnv.md)
+- [Dynamic Shell Commands](docs/dynamic_shell_commands)
+- [Shell Command Safety](docs/shell_command_safety)
+- [Chat Session Use](docs/chat_session_use)
+- [Shell Directive](shell_directive)
+- [Piped Content](Piped_Content)
+- [Direnv Integration](direnv)

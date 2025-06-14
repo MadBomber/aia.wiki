@@ -11,9 +11,7 @@ curl $URL | aia summarize --no-output_file | less
 The output from the `curl` command is appended to the prompt text contained in the `summarize.txt` file which is then fed into the back end for processing through an LLM. The response from that LLM process is then forwarded to the common pager for viewing.
 
 ## Related Topics
-- [Shell Integration](shell.md)
-- [Dynamic Shell Commands](docs/dynamic_shell_commands.md)
-- [Executable Prompts](executable_prompts.md)
-- [Shell Directive](shell_directive.md)
-
-
+- [Shell Integration](shell)
+- [Dynamic Shell Commands](docs/dynamic_shell_commands)
+- [Executable Prompts](executable_prompts)
+- [Shell Directive](shell_directive)

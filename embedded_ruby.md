@@ -32,5 +32,5 @@ ERB can execute arbitrary Ruby code. Only use trusted prompt files.
 
 ---
 
-For more on directives, see [prompt_directives.md](prompt_directives.md).
-For shell integration, see [shell_integration.md](shell_integration.md).
+For more on directives, see [prompt_directives.md](prompt_directives).
+For shell integration, see [shell_integration.md](shell_integration).

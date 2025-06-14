@@ -21,8 +21,8 @@ In this scenario, the model used will be "gpt-4o-mini". However, you can overrid
 If you do not like the default regex used to identify parameters within the prompt text, don't worry there is a way to configure it using the `--regex` option.
 
 ### Related Topics
-- [Configuration](../configuration.md)
-- [Expandable Configuration](expandable_configuration.md)
-- [My Configuration](my_configuration.md)
-- [Directive Syntax](directive_syntax.md)
-- [Direnv Integration](../direnv.md)
+- [Configuration](../configuration)
+- [Expandable Configuration](expandable_configuration)
+- [My Configuration](my_configuration)
+- [Directive Syntax](directive_syntax)
+- [Direnv Integration](../direnv)
