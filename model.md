@@ -20,3 +20,7 @@ Follow up (cntl-D or 'exit' to end) #=>
 //model dall-e-3
 Follow up (cntl-D or 'exit' to end) #=>
 ```
+
+### What if you forget the model ID?
+
+As of mid June 2025 the AIA program using the RubyLLM gem v1.3.1 has over 500 models available.  That's a lot of models to choose from. To see a list of the model IDs available, their provider and their modality you can use the --[available_models](available_models) CLI option or use the equivalent directive (//available_models) in the chat session.
