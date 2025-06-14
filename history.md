@@ -1,6 +1,6 @@
 # History
 
-AIA began as a tiny script called `aip.rb` in August 2023 to experiment with parameterized prompts. It evolved through several repos and refactors:
+AIA began as a tiny quick and dirty script called `aip.rb` in August 2023 to experiment with parameterized prompts. It evolved through several repos and refactors:
 
 - Started as `aip.rb` in the [scripts repo](https://github.com/MadBomber/scripts)
 - Moved to [experiments repo](https://github.com/MadBomber/experiments)
