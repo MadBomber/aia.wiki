@@ -4,11 +4,8 @@ Every switch option has an associated [[Config Item]] which can be access using 
 | ------------- | -- | ----------- | ------------- | --------- |
 | --[[chat]]    |    | chat?       | false         | AIA_CHAT |
 | --[[debug]]   | -d | debug?      | false         | AIA_DEBUG |
-| --[[edit]].   | -e | edit?       | false         | AIA_EDIT |
-| --[[erb]]     |    | erb?        | false         | AIA_ERB |
 | --[[fuzzy]]   |    | fuzzy?      | faluse        | AIA_FUZZY |
 | --[[help]]    | -h | help?       | false         | AIA_HELP |
-| --[[shell]]   |    | shell?      | false         | AIA_SHELL |
 | --[[speak]].  |.   | speak?      | faluse        | AIA_SPEAK |
 | --[[terse]]   |    | terse?      | false         | AIA_TERSE |
 | --[[verbose]] | -v | verbose?    | false         | AIA_VERBOSE |
