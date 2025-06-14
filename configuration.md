@@ -71,7 +71,6 @@ The most commonly used configuration options:
 | config_file | -c, --config_file | ~/.aia/config.yml | AIA_CONFIG_FILE |
 | debug | -d, --debug | false | AIA_DEBUG |
 | embedding_model | --em, --embedding_model | text-embedding-ada-002 | AIA_EMBEDDING_MODEL |
-| erb | | true | AIA_ERB |
 | frequency_penalty | --frequency_penalty | 0.0 | AIA_FREQUENCY_PENALTY |
 | fuzzy | -f, --fuzzy | false | AIA_FUZZY |
 | image_quality | --iq, --image_quality | standard | AIA_IMAGE_QUALITY |
@@ -93,7 +92,6 @@ The most commonly used configuration options:
 | role | -r, --role | | AIA_ROLE |
 | roles_dir | | ~/.prompts/roles | AIA_ROLES_DIR |
 | roles_prefix | --roles_prefix | roles | AIA_ROLES_PREFIX |
-| shell | | true | AIA_SHELL |
 | speak | --speak | false | AIA_SPEAK |
 | speak_command | | afplay | AIA_SPEAK_COMMAND |
 | speech_model | --sm, --speech_model | tts-1 | AIA_SPEECH_MODEL |
