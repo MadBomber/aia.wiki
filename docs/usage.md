@@ -26,8 +26,8 @@ aia -o output.md my_prompt
 ```
 
 ### Related Topics
-- [What is a Prompt ID?](what_is_a_prompt_id.md)
-- [Configuration](../configuration.md)
-- [CLI Options](../CLI-Options.md)
-- [Switch Options](../Switch-Options.md)
-- [Value Options](../Value-Options.md)
+- [What is a Prompt ID?](What-Is-A-Prompt-ID)
+- [Configuration](Configuration)
+- [CLI Options](CLI-Options)
+- [Switch Options](Switch-Options)
+- [Value Options](Value-Options)
