@@ -15,5 +15,5 @@ When processing a prompt file without a `.json` history file, variables are alwa
 
 ---
 
-For more on contributing, see [Contributing](Contributing).
-For project history, see [History](History).
+For more on contributing, see [Contributing](contributing).
+For project history, see [History](history).

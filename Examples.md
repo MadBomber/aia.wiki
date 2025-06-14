@@ -479,8 +479,8 @@ aia --model gpt4 my_prompt    # Incorrect
 ```
 
 ## Related Topics
-- [My Most Powerful Prompt](My-Most-Powerful-Prompt)
-- [Executable Prompts](Executable-Prompts)
-- [Shell Integration](Shell-Integration)
-- [RubyLLM::Tool Support](Tools)
-- [Prompt Directives](Prompt-Directives)
+- [My Most Powerful Prompt](my_most_powerful_prompt)
+- [Executable Prompts](executable_prompts)
+- [Shell Integration](shell_integration)
+- [RubyLLM::Tool Support](tools)
+- [Prompt Directives](prompt_directives)

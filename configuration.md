@@ -157,4 +157,4 @@ speak_command: afplay
 Analyze the following data and provide insights...
 ```
 
-For advanced configuration, see [Prompt Directives](Prompt-Directives) and [Shell Integration](Shell-Integration).
+For advanced configuration, see [Prompt Directives](prompt_directives) and [Shell Integration](shell_integration).

@@ -95,4 +95,4 @@ This directory is created automatically on first run.
 
 ---
 
-For more configuration options, see [Configuration](Configuration).
+For more configuration options, see [Configuration](configuration).

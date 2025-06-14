@@ -13,4 +13,4 @@ For major changes, please open an issue to discuss your ideas first.
 
 ---
 
-See also [Development](Development) for technical details.
+See also [Development](development) for technical details.

@@ -30,5 +30,5 @@ With great power comes great responsibility! Shell integration can execute any c
 
 ---
 
-For more on embedding Ruby, see [Embedded Ruby](Embedded-Ruby).
-For directive usage, see [Prompt Directives](Prompt-Directives).
+For more on embedding Ruby, see [Embedded Ruby](embedded_ruby).
+For directive usage, see [Prompt Directives](prompt_directives).
