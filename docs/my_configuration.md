@@ -16,7 +16,7 @@ export AIA_MODEL=gpt-4o-mini
 # for feedback while waiting for the LLM to respond.
 export AIA_VERBOSE=true
 
-alias chat='aia --chat --shell --erb --terse'
+alias chat='aia --chat --terse'
 
 # rest of the file is the completion function
 ```

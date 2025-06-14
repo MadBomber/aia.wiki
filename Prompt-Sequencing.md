@@ -54,7 +54,7 @@ As command line options both --next and --pipeline have the same capabilities as
 
 They can also be used with the `//config` directive inside prompt files.  For example in the prompt file `one.txt` you could use the directive `//config next two` to specify that the next prompt in the sequence after one is two.  Or use the directive `//config pipeline two,three,four` to layout the entire sequence in the first prompt file.
 
-Since these directives are inside the prompt file you can take advantage of parameterization, shell scripting, environment variables and ERB to generate the actual text of the directive.  For shell integration or ERB embedding you will have to use the `--shell` or `--erb` or both command line options. This allows you to make the prompt sequence conditional or even change the order of steps within the sequence based upon your needs.
+Since these directives are inside the prompt file you can take advantage of parameterization, shell scripting, environment variables and ERB to generate the actual text of the directive.  This allows you to make the prompt sequence conditional or even change the order of steps within the sequence based upon your needs.
 
 A use case for this kind of capability may be that you are using a model that updated daily.  You have a sequence of prompts that you want to fire when the first prompt contains some magic words.
 
