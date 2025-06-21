@@ -4,6 +4,7 @@ Every switch option has an associated [[Config Item]] which can be access using 
 | ------------- | -- | ----------- | ------------- | --------- |
 | --[[chat]]    |    | chat?       | false         | AIA_CHAT |
 | --[[debug]]   | -d | debug?      | false         | AIA_DEBUG |
+| --[[exec]]    |    | exec?       | false         | AIA_EXEC |
 | --[[fuzzy]]   |    | fuzzy?      | faluse        | AIA_FUZZY |
 | --[[help]]    | -h | help?       | false         | AIA_HELP |
 | --[[speak]].  |.   | speak?      | faluse        | AIA_SPEAK |

@@ -337,6 +337,153 @@ aia --fuzzy
    aia --chat --tools shared --allowed_tools read_file,write_file
    ```
 
+### Executable Prompt File Issues
+
+**Symptoms:**
+- Executable prompt content not appearing in LLM input
+- Content from executable file seems to be ignored
+- Only base prompt content is processed
+
+**Solutions:**
+
+#### Issue: `__END__` Marker Conflict
+
+**Problem Description:**
+When using an executable prompt file that references a base prompt containing a `__END__` marker, the executable file's content gets filtered out because it appears after the `__END__` line in the combined prompt.
+
+**Example of the Problem:**
+
+Base prompt file (`~/.prompts/system.txt`):
+```text
+You are a helpful assistant with system-level access.
+
+Follow these guidelines:
+- Be thorough and accurate
+- Provide detailed explanations
+
+__END__
+This is a comment block that won't be processed.
+Additional documentation goes here.
+```
+
+Executable prompt file (`my_prompt`):
+```bash
+#!/usr/bin/env aia run system --exec --no-out_file
+Analyze the current system status and provide recommendations.
+```
+
+When executed, the content "Analyze the current system status..." appears AFTER the `__END__` marker in memory, so it gets filtered out as a comment.
+
+**Solution:**
+
+Replace the `__END__` marker with HTML-style comments in your base prompt:
+
+```text
+You are a helpful assistant with system-level access.
+
+Follow these guidelines:
+- Be thorough and accurate  
+- Provide detailed explanations
+
+<!--
+This is a comment block that won't be processed.
+Additional documentation goes here.
+-->
+```
+
+**Alternative Solutions:**
+
+1. **Remove `__END__` entirely** if comments aren't needed:
+   ```text
+   You are a helpful assistant with system-level access.
+   
+   Follow these guidelines:
+   - Be thorough and accurate
+   - Provide detailed explanations
+   ```
+
+2. **Use a different base prompt** without `__END__` markers for executable prompts.
+
+3. **Move comments to the top** of the base prompt file:
+   ```text
+   <!--
+   Documentation and comments at the top
+   -->
+   
+   You are a helpful assistant with system-level access.
+   ```
+
+#### Issue: Dynamic Content Not Processing
+
+**Problem:** Content with environment variables, shell commands, or directives not being processed.
+
+**Solution:** Ensure the `--exec` option is used in the shebang line:
+
+```bash
+# ❌ Wrong - dynamic content won't be processed
+#!/usr/bin/env aia run system --no-out_file
+
+# ✅ Correct - dynamic content will be processed  
+#!/usr/bin/env aia run system --exec --no-out_file
+```
+
+#### Issue: File Permissions
+
+**Problem:** Executable prompt file can't be executed.
+
+**Solutions:**
+
+1. **Make file executable:**
+   ```bash
+   chmod +x my_prompt
+   ```
+
+2. **Check file permissions:**
+   ```bash
+   ls -la my_prompt
+   # Should show execute permissions (x)
+   ```
+
+3. **Test execution directly:**
+   ```bash
+   ./my_prompt
+   # Should work if permissions are correct
+   ```
+
+#### Issue: Shebang Line Problems
+
+**Problem:** Shebang line not working or command not found.
+
+**Solutions:**
+
+1. **Verify AIA location:**
+   ```bash
+   which aia
+   # Use the full path if needed: #!/usr/local/bin/aia
+   ```
+
+2. **Test shebang line syntax:**
+   ```bash
+   # Simple test
+   head -1 my_prompt
+   # Should show: #!/usr/bin/env aia run [options]
+   ```
+
+3. **Common shebang patterns:**
+   ```bash
+   # Basic executable prompt
+   #!/usr/bin/env aia run --no-out_file
+   
+   # With dynamic content processing
+   #!/usr/bin/env aia run --exec --no-out_file
+   
+   # With specific base prompt
+   #!/usr/bin/env aia run system --exec --no-out_file
+   
+   # With tools
+   #!/usr/bin/env aia run --exec --no-out_file --tools shared
+   ```
+
 ## Debug Mode Usage
 
 Enable comprehensive debugging:

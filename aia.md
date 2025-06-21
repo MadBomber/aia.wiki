@@ -108,8 +108,8 @@ A prompt ID is the basename of a text file (extension *.txt) located in a prompt
 This file contains the context and instructions for the LLM to follow. The prompt ID is what you use as an option on the command line to specify which prompt text file to use. Prompt files can have comments, parameters, directives and ERB blocks along with the instruction text to feed to the LLM. It can also have shell commands and use system environment variables.  Consider the following example:
 
 ```plaintext
-#!/usr/bin/env aia run
-# ~/.prompts/example.txt
+#!/usr/bin/env aia run --exec
+# ~/.prompts/example.txt  
 # Desc: Be an example prompt with all? the bells and whistles
 
 # Set the configuration for this prompt

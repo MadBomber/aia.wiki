@@ -20,6 +20,7 @@ Prompt directives are special instructions embedded in prompt files or chat sess
 | pipeline    |            | Specify a pipeline of prompt IDs         |
 | clear       |            | Clear the context (in chat)              |
 | help        |            | Show available directives                |
+| tools       |            | List available tools/functions for LLMs  |
 
 ## Examples
 
@@ -39,6 +40,10 @@ Prompt directives are special instructions embedded in prompt files or chat sess
   ```
   //ruby puts [1,2,3].sum
   ```
+- List available tools:
+  ```
+  //tools
+  ```
 
 ## Using Directives in Chat
 Directives can be used interactively in chat mode, allowing dynamic context changes and workflow control.
@@ -50,3 +55,4 @@ For more details on each directive, see:
 - [Embedded Ruby](embedded_ruby)
 - [Configuration](configuration)
 - [Include Directive](include_directive)
+- [Tools Directive](tools_directive)
