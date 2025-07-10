@@ -4,7 +4,7 @@
 
 ## Getting Started
 - [Installation](installation)
-- [Usage](docs/usage)
+- [Usage](usage)
 - [Configuration](configuration)
 - [License](license)
 
