@@ -3,15 +3,17 @@
 **The Prompt is the Code**
 
 ```plain
-     ,      ,
-     (\____/) AI Assistant
-      (_oo_)   Fancy LLM
-        (O)     is Online
-      __||__    \)
-    [/______\]  /
-   / \__AI__/ \/
-  /    /__\
- (\   /____\
+
+       ,      ,
+       (\____/) AI Assistant (v0.9.10) is Online
+        (_oo_)   gpt-4o-mini (supports tools)
+         (O)       using ruby_llm (v1.3.1 MCP v0.6.1)
+       __||__    \) model db was last refreshed on
+     [/______\]  /    2025-07-17
+    / \__AI__/ \/      I did not bring any tools
+   /    /__\
+  (\   /____\
+
 ```
 
 Welcome to the **AIA Command-Line Utility**! AIA is a cutting-edge command-line utility that facilitates interaction with AI models through dynamic prompt management. It automates the management of pre-compositional prompts and executes generative AI commands with enhanced features including:
