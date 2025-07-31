@@ -5,11 +5,11 @@
 ```plain
 
        ,      ,
-       (\____/) AI Assistant (v0.9.10) is Online
+       (\____/) AI Assistant (v0.9.11) is Online
         (_oo_)   gpt-4o-mini (supports tools)
-         (O)       using ruby_llm (v1.3.1 MCP v0.6.1)
+         (O)       using ruby_llm (v1.4.0 MCP v0.6.1)
        __||__    \) model db was last refreshed on
-     [/______\]  /    2025-07-17
+     [/______\]  /    2025-07-30
     / \__AI__/ \/      I did not bring any tools
    /    /__\
   (\   /____\
